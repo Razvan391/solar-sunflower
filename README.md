@@ -6,13 +6,25 @@ Two-axis solar tracker built with an Arduino Uno. Six solar panels, LDR light se
 [Watch the demo video]([https://youtu.be/XXXX](https://youtu.be/xN30FfZe_lA))
 
 ## Design (AutoCAD)
-![AutoCAD design](images/autocad1.jpg)
+![AutoCAD design 1](Autocad1.jpeg)
+![AutoCAD design 2](Autocad2.jpeg)
+![AutoCAD design 3](Autocad3.jpeg)
 
 ## Schematic
-![Circuit schematic](images/schematic.jpg)
+![Circuit schematic](schematic1.jpeg)
+![Wiring schematic](schematic2.jpeg)
 
 ## Final build
-![Final build](images/final.jpg)
+![Final build](solar-panel.jpeg)
+
+## Build progress
+![Progress 1](progress.jpeg)
+![Progress 2](progress2.jpeg)
+![Progress 3](progress3.jpeg)
+![Progress 4](progress4.jpeg)
+
+## Electronics
+![Arduino wiring](arduino.jpeg)
 
 ## Components
 - Arduino Uno
